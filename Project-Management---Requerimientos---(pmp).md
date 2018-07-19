@@ -22,7 +22,7 @@ Fenómeno en el cual el equipo de proyecto entrega más funcionalidades o caract
 * Requerimientos demasiados detallados.
 
 # Guía para especificaciones de requerimientos. 
-* Regla 1: Definir requerimiento explícitamente en un documento formal, aprobado y firmado por los responsables del proyecto y del Cliente. 
+* Regla 1: Definir requerimientos explícitamente en un documento formal, aprobado y firmado por los responsables del proyecto y del Cliente. 
 * Regla 2: Sea realista; asuma que si el requerimiento puede ser mal interpretado, va a ser mal interpretado. 
 * Regla 3: Sea realista; reconozca que en su proyecto van a surgir cambios y no todo va a seguir los cambios pensados.
 * Regla 4: Siempre que sea posible incluya dibujos, gráficos, modelos, prototipos, etc... cuando presenta la formulación de los requerimientos.
